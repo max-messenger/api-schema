@@ -3835,3 +3835,5 @@ components:
       required:
         - error_code
         - user_ids
+
+# schema-sync test change
