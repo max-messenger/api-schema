@@ -310,20 +310,6 @@ x-tagGroups:
       - new_comment_message_model
       - update_model
 paths:
-  /test-only/schema-sync-pat-probe:
-    get:
-      tags:
-        - bots
-      operationId: getTestOnlySchemaSyncPatProbe
-      summary: TEST ONLY - schema sync publishing probe
-      description: Synthetic endpoint for a schema synchronization test.
-      responses:
-        '200':
-          description: Synthetic test result
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/SimpleQueryResult'
   /me:
     get:
       tags:
@@ -3181,6 +3167,9 @@ components:
       type: object
       description: Simple response to request
       properties:
+        test_service_pat_probe:
+          description: TEST ONLY synthetic field for the schema-sync publishing check.
+          type: boolean
         success:
           description: '`true` if request was successful. `false` otherwise'
           type: boolean
